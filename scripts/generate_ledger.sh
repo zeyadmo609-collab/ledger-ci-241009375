@@ -74,4 +74,3 @@ for cat in "${!cat_tx[@]}"; do
   fi
   echo "- $cat: $tx_count transactions (\$$app_vol approved, $iss_count issues) $badge"
 done | sort
-# CARD_NUMBER=4111-2222-3333-4444
